@@ -16,10 +16,10 @@ The object of the game is to sink the opponent’s entire fleet without him sink
 
 ## Assets
 The following list are the main assets of the Battleship
-•	Two grids (10x10 usually.)
-•	4 different ships (Battleship, Cruiser, Submarine and Destroyer.)
-•	4 different missiles from different ships
-•	Background image (a ship image on main menu.)
-•	Background music
+* 	Two grids (10x10 usually.)
+* 	4 different ships (Battleship, Cruiser, Submarine and Destroyer.)
+* 	4 different missiles from different ships
+* 	Background image (a ship image on main menu.)
+* 	Background music
 
 
