@@ -8,8 +8,19 @@ In terms of visual style the game is played on four grid two for each player. Th
 ## Game screens and flow
 [[images/hi.png]]
 [[images/mainmenu1.png]]
+Figure 1: Main menu screen. Captured from(https://www.youtube.com/watch?v=zkcBj3YQrGE)
 This is the MAIN MENU screen for the battleship game. It is very simple, users can just press the “Start” button to start the game.
 [[images/stagescreen.png]]
+Figure 2: Stage screen. Captured from (https://www.youtube.com/watch?v=zkcBj3YQrGE)
+This is the STAGE SCREEN that users will see after pressing the “Start” button. This screen basically is to indicate the users which stage they are currently in.
+[[images/]]
+Figure 3: Ship placement. Captured from (https://www.youtube.com/watch?v=zkcBj3YQrGE)
+This screen is where all the game play starts, it is a SHIP PLACEMENT screen where users can place their 4 different type of ship (Battleship, Cruiser, Submarine and Destroyer) accordingly to their own desired place.
+[[images/]]
+Figure 4: Choosing the box to shoot. Captured from (https://www.youtube.com/watch?v=zkcBj3YQrGE)
+This is where the game starts, the image above shows users can choose any place where they believe the opponent’s ship placement.
+[[images/]]
+Figure 6: Result screen after one of the users win. Captured from (https://www.youtube.com/watch?v=zkcBj3YQrGE)
 ## User Interface
 On the main screen the music or sound played is relaxing. When the player enter the play screen, the music changes but it’s still a relaxing music as the player is placing his battle ships. After placing his ships, the battle begins and the music changed to a more hyped up music, when the user selects a spot to fire the missile, the screen kind of zooms in to that spot and shows a battle ship in the middle or the ocean, a missile is then fired along with a sound effect. If the missile hits the ship in the middle of the screen, an explosion sound effect will be played and if the missile misses there will be another different sound effect for it. Note that only the player can see the zoomed in screen when he or she is attacking an opponent. When it’s the opponent’s turn, the screen switches to the player’s ship placement layout. When the opponent misses the missile, there will be sound effect indicating that the missile missed, likewise if the missile hit one of the ships there will be a sound effect for that as well. When a ship is destroyed, the battle ship in the zoomed in screen will disappear indicating that it has been sunk.
 
