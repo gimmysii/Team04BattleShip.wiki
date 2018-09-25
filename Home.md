@@ -1,4 +1,4 @@
-![](https://www.google.com/search?q=photo&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiY0fLGs9XdAhWQfCsKHWsBBy4Q_AUIDigB&biw=1366&bih=657#imgrc=jN-Br1KRhWXbhM:)# Welcome to the Team04BattleShip wiki!
+![](C:\Users\User\Team04BattleShip.wiki\images)![](https://www.google.com/search?q=photo&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiY0fLGs9XdAhWQfCsKHWsBBy4Q_AUIDigB&biw=1366&bih=657#imgrc=jN-Br1KRhWXbhM:)# Welcome to the Team04BattleShip wiki!
 
 
 ## Team and title details
