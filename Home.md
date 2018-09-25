@@ -1,6 +1,6 @@
-# Welcome to the Team04BattleShip wiki!
+![](C:\Users\User\Team04BattleShip.wiki\images)![](https://www.google.com/search?q=photo&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiY0fLGs9XdAhWQfCsKHWsBBy4Q_AUIDigB&biw=1366&bih=657#imgrc=jN-Br1KRhWXbhM:)# Welcome to the Team04BattleShip wiki!
 
-
+[[images/Untitled.png]]
 ## Team and title details
 Members in our team are Daniel Wong , Gimmy Sii and Chuan Hek and the title of the game is Batteship.
 ## Overview of the gameplay
@@ -21,5 +21,6 @@ The following list are the main assets of the Battleship
 * 	4 different missiles from different ships
 * 	Background image (a ship image on main menu.)
 * 	Background music
+file:///C:/Users/User/Team04BattleShip.wiki/gamescreen.png
 
-
+![](images/Untitled.png)
