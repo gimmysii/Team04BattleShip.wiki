@@ -21,5 +21,5 @@ The following list are the main assets of the Battleship
 * 	4 different missiles from different ships
 * 	Background image (a ship image on main menu.)
 * 	Background music
-
+file:///C:/Users/User/Team04BattleShip.wiki/gamescreen.png
 
