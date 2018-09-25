@@ -23,3 +23,4 @@ The following list are the main assets of the Battleship
 * 	Background music
 file:///C:/Users/User/Team04BattleShip.wiki/gamescreen.png
 
+https://github.com/gimmysii/Team04BattleShip/issues/2#issue-363413024
